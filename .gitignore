@@ -1,0 +1,63 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+
+# Local env / secrets
+.env
+.env.local
+.env.*
+!.env.example
+iqlabs.dev/.env
+iqlabs.dev/.env.*
+!iqlabs.dev/.env.example
+services/datafeed/.env
+services/datafeed/.env.*
+!services/datafeed/.env.example
+services/replay-service/.env
+services/replay-service/.env.*
+!services/replay-service/.env.example
+
+# Frontend build artifacts
+iqlabs.dev/node_modules/
+iqlabs.dev/dist/
+iqlabs.dev/.vite/
+iqlabs.dev/.eslintcache
+iqlabs.dev/.stylelintcache
+iqlabs.dev/.cache/
+iqlabs.dev/coverage/
+iqlabs.dev/.nyc_output/
+iqlabs.dev/npm-debug.log*
+iqlabs.dev/yarn-debug.log*
+iqlabs.dev/yarn-error.log*
+iqlabs.dev/pnpm-debug.log*
+iqlabs.dev/node_modules/
+
+# Replay service runtime data
+services/replay-service/bin/*
+!services/replay-service/bin/.gitkeep
+services/replay-service/missing_sessions.log
+
+# Rust build artifacts
+target/
+logs/
+
+# Operational / personal artifacts
+foo/
+foo2/
+foobar/
+dev.json
+output.bin
+headers.txt
+recover/*.txt
+recover/*.csv
+!recover/*.example.csv

@@ -1,0 +1,47 @@
+# ---- VCS / editor ----
+.git
+.gitignore
+.vscode/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.env
+.env.*
+
+# ---- Django ----
+db.sqlite3
+staticfiles/
+media/
+
+# ---- Docker / compose ----
+docker-compose*.yml
+docker-compose*.md
+deploy/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Tests / coverage ----
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ---- Node / frontend (if ever added here) ----
+node_modules/
+dist/
+build/
+
+# ---- Repo areas not needed for backend image ----
+iqlabs.dev/
+services/replay-service/
+smart-contracts/
+foo/
+foo2/
+foobar/
+output.bin
+headers.txt

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+Dockerfile
+**/*.env
+!.env.production
+**/*.md
+.DS_Store
+.vite/
+localhost+*.pem
+docs/

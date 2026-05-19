@@ -1,0 +1,28 @@
+:80 {
+    root * /srv
+    # Serve SPA assets with gzip/zstd compression
+    encode gzip zstd
+
+    header {
+        X-Frame-Options "SAMEORIGIN"
+        X-Content-Type-Options "nosniff"
+        X-XSS-Protection "1; mode=block"
+        Referrer-Policy "strict-origin-when-cross-origin"
+    }
+
+    @static {
+        path *.js *.css *.png *.jpg *.jpeg *.gif *.ico *.svg *.woff *.woff2 *.ttf *.eot
+    }
+    header @static Cache-Control "public, immutable"
+    @index path /index.html
+    header @index Cache-Control "no-cache, no-store, must-revalidate"
+
+    # Health endpoint for container checks
+    handle_path /health {
+        header Content-Type text/plain
+        respond "healthy\n" 200
+    }
+
+    try_files {path} {path}/ /index.html
+    file_server
+}
